@@ -74,7 +74,7 @@ const ids = [
   'ANWiy9TUA13EDCDaZ623BKdwKvKPKHEcxcR3A6soc7yCrKGueLsqf2qjsW1Yp62eTYFQaO1m3__cFJ38i44AtRK-OE0jFB9Yc014zlojbm_sqcc5i-VmRKipBfPPw7kHhJrMKT8By4FZQg'
 ];
 const base = 'https://lh3.googleusercontent.com/gps-cs-s/';
-const fallback = ['img/card-facial.webp', 'img/card-corporal.webp', 'img/card-masajes.webp', 'img/card-laser.webp'];
+const fallback = ['card-facial.webp', 'card-corporal.webp', 'card-masajes.webp', 'card-laser.webp'];
 const gallery = $('#gallery');
 let photos = [];
 
